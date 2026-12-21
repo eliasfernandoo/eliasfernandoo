@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="208" viewBox="0 0 900 208" role="img" aria-labelledby="t d">
+<title id="t">about: git log --graph</title>
+<desc id="d">analista de TI na N-MultiFibra, com foco em desenvolvimento full stack. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. painéis web em Next.js e React. app mobile em React Native com Expo. init: analista de TI</desc>
+<style>
+.m{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{opacity:0;animation:on .4s ease-out forwards}
+@keyframes on{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}
+</style>
+<rect width="900" height="208" rx="10" fill="#0a0a0b"/>
+
+<line class="c" x1="52" y1="39" x2="52" y2="175" stroke="#b3121d" stroke-width="2" style="animation-delay:.1s"/>
+<g class="c" style="animation-delay:0.20s">
+<rect x="46" y="33" width="12" height="12" rx="2" fill="#ff2d3a" stroke="#ff2d3a" stroke-width="2"/>
+<text class="m" x="76" y="44"><tspan fill="#7d7d85">4f2a9c1</tspan> <tspan fill="#ff2d3a">(HEAD -&gt; main)</tspan> <tspan fill="#e8e8ea">analista de TI na N-MultiFibra, com foco em desenvolvimento full stack</tspan></text>
+</g>
+<g class="c" style="animation-delay:0.38s">
+<rect x="46" y="67" width="12" height="12" rx="2" fill="#0a0a0b" stroke="#ff2d3a" stroke-width="2"/>
+<text class="m" x="76" y="78"><tspan fill="#7d7d85">8b7d3e0</tspan> <tspan fill="#e8e8ea">APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL</tspan></text>
+</g>
+<g class="c" style="animation-delay:0.56s">
+<rect x="46" y="101" width="12" height="12" rx="2" fill="#0a0a0b" stroke="#ff2d3a" stroke-width="2"/>
+<text class="m" x="76" y="112"><tspan fill="#7d7d85">c91e5a7</tspan> <tspan fill="#e8e8ea">painéis web em Next.js e React</tspan></text>
+</g>
+<g class="c" style="animation-delay:0.74s">
+<rect x="46" y="135" width="12" height="12" rx="2" fill="#0a0a0b" stroke="#ff2d3a" stroke-width="2"/>
+<text class="m" x="76" y="146"><tspan fill="#7d7d85">a5d2f48</tspan> <tspan fill="#e8e8ea">app mobile em React Native com Expo</tspan></text>
+</g>
+<g class="c" style="animation-delay:0.92s">
+<rect x="46" y="169" width="12" height="12" rx="2" fill="#0a0a0b" stroke="#ff2d3a" stroke-width="2"/>
+<text class="m" x="76" y="180"><tspan fill="#7d7d85">0d3f6b2</tspan> <tspan fill="#e8e8ea">init: analista de TI</tspan></text>
+</g>
+</svg>

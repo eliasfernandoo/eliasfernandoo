@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="92" viewBox="0 0 900 92" role="img" aria-labelledby="t d">
+<title id="t">projects</title>
+<desc id="d">0 repositórios públicos. Todos os projetos são privados no momento.</desc>
+<style>
+.m{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.c{opacity:0;animation:on .4s ease-out forwards}
+@keyframes on{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}
+</style>
+<rect width="900" height="92" rx="10" fill="#0a0a0b"/>
+
+<text class="m" x="40" y="40"><tspan fill="#ff2d3a">$</tspan><tspan fill="#e8e8ea"> gh repo list --pinned</tspan></text>
+<text class="m c" x="40" y="66" fill="#7d7d85" style="animation-delay:.4s">0 repositórios públicos · todos os projetos são privados no momento</text>
+</svg>

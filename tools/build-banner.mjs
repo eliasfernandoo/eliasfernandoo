@@ -106,8 +106,9 @@ ${out.join('\n')}
 `;
 }
 
-for (const [name, theme] of Object.entries(THEMES)) {
-  const file = join(root, 'assets', `banner-${name}.svg`);
+// um tema só (escuro): o cartão escuro fica igual no GitHub claro e no escuro
+for (const theme of [THEMES.dark]) {
+  const file = join(root, 'assets', 'banner.svg');
   writeFileSync(file, build(theme));
   console.log('ok', file);
 }

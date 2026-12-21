@@ -200,8 +200,7 @@ function renderStreak(t) {
   return o.join('\n') + '\n</svg>\n';
 }
 
-for (const [name, t] of Object.entries(THEMES)) {
-  writeFileSync(join(root, 'assets', `stats-${name}.svg`), renderStats(t));
-  writeFileSync(join(root, 'assets', `streak-${name}.svg`), renderStreak(t));
-}
+// um tema só (escuro): o cartão escuro fica igual no GitHub claro e no escuro
+writeFileSync(join(root, 'assets', 'stats.svg'), renderStats(THEMES.dark));
+writeFileSync(join(root, 'assets', 'streak.svg'), renderStreak(THEMES.dark));
 console.log(JSON.stringify({ ...stats, days: `${Object.keys(days).length} dias com commit`, languages: stats.languages.slice(0, 6) }, null, 1));

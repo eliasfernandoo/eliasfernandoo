@@ -1,21 +1,14 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="Elias Fernando — Analista de TI na N-MultiFibra, Desenvolvimento Full Stack" width="900">
-  </picture>
+  <img src="assets/banner.svg" alt="Elias Fernando — Analista de TI na N-MultiFibra, Desenvolvimento Full Stack" width="900">
 </p>
 
 Construindo APIs, painéis web e apps mobile de ponta a ponta, do banco de dados à interface.
 
 ### ▪ about &nbsp;`git log --graph`
 
-```text
-* 4f2a9c1 (HEAD -> main) analista de TI na N-MultiFibra, com foco em desenvolvimento full stack
-* 8b7d3e0 APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL
-* c91e5a7 painéis web em Next.js e React
-* a5d2f48 app mobile em React Native com Expo
-* 0d3f6b2 init: analista de TI
-```
+<p align="center">
+  <img src="assets/about.svg" alt="Analista de TI na N-MultiFibra, com foco em desenvolvimento full stack. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. Painéis web em Next.js e React. App mobile em React Native com Expo." width="900">
+</p>
 
 ### ▪ stack &nbsp;`ls ~/stack | wc -l`
 
@@ -39,27 +32,20 @@ Construindo APIs, painéis web e apps mobile de ponta a ponta, do banco de dados
 ### ▪ stats &nbsp;`git shortlog -sn --since="1 year ago"`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img src="assets/stats-dark.svg" alt="Estatísticas dos últimos 12 meses: commits, pull requests, issues, repositórios, dias ativos e linguagens" width="900">
-  </picture>
+  <img src="assets/stats.svg" alt="Estatísticas dos últimos 12 meses: commits, pull requests, issues, repositórios, dias ativos e linguagens" width="900">
 </p>
 
 ### ▪ streak &nbsp;`git log --since="1 year ago" --format=%ad | uniq -c`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/streak-light.svg">
-    <img src="assets/streak-dark.svg" alt="Calendário de contribuições dos últimos 12 meses, com sequência atual e maior sequência" width="900">
-  </picture>
+  <img src="assets/streak.svg" alt="Calendário de contribuições dos últimos 12 meses, com sequência atual e maior sequência" width="900">
 </p>
 
 ### ▪ projects &nbsp;`gh repo list --pinned`
 
-```text
-$ gh repo list --pinned
-0 repositórios públicos — todos os meus projetos são privados no momento.
-```
+<p align="center">
+  <img src="assets/projects.svg" alt="0 repositórios públicos. Todos os projetos são privados no momento." width="900">
+</p>
 
 ### ▪ contact &nbsp;`cat contact.txt`
 
@@ -68,7 +54,6 @@ $ gh repo list --pinned
   <a href="mailto:eliasfernando.2007@gmail.com"><img src="https://img.shields.io/badge/eliasfernando.2007@gmail.com-0a0a0b?style=flat-square&logo=gmail&logoColor=ff2d3a" alt="E-mail"></a>
 </p>
 
-```text
-$ git push origin main
-Writing objects: 100% (done).
-```
+<p align="center">
+  <img src="assets/push.svg" alt="git push origin main: 100%, concluído" width="900">
+</p>
