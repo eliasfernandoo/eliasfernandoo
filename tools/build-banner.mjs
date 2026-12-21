@@ -22,11 +22,11 @@ const FONT = {
 
 const THEMES = {
   dark: {
-    bg: '#0a0a0b', ghost: '#1a0d0f', text: '#e8e8ea', muted: '#7d7d85',
+    bg: '#0a0a0b', ghost: '#18181b', text: '#e8e8ea', muted: '#7d7d85',
     reds: ['#4a0b10', '#7d0f17', '#b3121d', '#e11520', '#ff2d3a'],
   },
   light: {
-    bg: '#fafafa', ghost: '#f0dcdd', text: '#16161a', muted: '#6a6a72',
+    bg: '#fafafa', ghost: '#ebebee', invert: true, text: '#16161a', muted: '#6a6a72',
     reds: ['#f2b4b8', '#e2757c', '#cc3b45', '#b00f1c', '#8a0a14'],
   },
 };
@@ -59,10 +59,12 @@ function build(t) {
     for (let r = 0; r < PH_N; r++) for (let c = 0; c < PH_N; c++) {
       const v = rgb(r * PH_N + c);
       const x = px + c * PH_PITCH, y = py + r * PH_PITCH;
-      if (isWall(v)) { ghost(x, y, PH_CELL); continue; }
+      const lit = (rr, cc) => rr >= 0 && cc >= 0 && rr < PH_N && cc < PH_N && !isWall(rgb(rr * PH_N + cc));
+      const isolated = ![[-1, 0], [1, 0], [0, -1], [0, 1]].some(([dr, dc]) => lit(r + dr, c + dc));
+      if (isWall(v) || isolated) { ghost(x, y, PH_CELL); continue; }
       // pele clara = vermelho forte; cabelo/contorno escuros = vermelho fundo
       const lvl = Math.max(1, Math.min(4, Math.floor((lum(v) / 255) * 5.2 - 0.1)));
-      pushCell(x, y, PH_CELL, t.reds[lvl], 0.2 + rnd() * 1.6);
+      pushCell(x, y, PH_CELL, t.reds[t.invert ? 5 - lvl : lvl], 0.2 + rnd() * 1.6);
     }
     nameX = px + PH_N * PH_PITCH + 44;
     nameY = py + Math.round((PH_N * PH_PITCH - 7 * PITCH) / 2) - 14;
@@ -98,7 +100,7 @@ function build(t) {
 <rect x="24" y="24" width="10" height="10" rx="1" fill="${t.reds[4]}"/>
 <text class="mono" x="44" y="34"><tspan fill="${t.reds[4]}">${PROMPT[0]}</tspan><tspan fill="${t.muted}">@</tspan><tspan fill="${t.text}">${PROMPT[1]}</tspan><tspan fill="${t.muted}">:~$ </tspan><tspan fill="${t.text}">${PROMPT[2]}</tspan></text>
 ${out.join('\n')}
-<text class="mono fade" x="${nameX}" y="${tagY}" fill="${t.text}">${esc(TAGLINE)}</text>
+<text class="mono fade" x="${nameX}" y="${tagY}" fill="${t.text}" textLength="${TAGLINE.length * 9}" lengthAdjust="spacingAndGlyphs">${esc(TAGLINE)}</text>
 <rect class="cur" x="${nameX + TAGLINE.length * 9 + 6}" y="${tagY - 13}" width="9" height="17" fill="${t.reds[4]}"/>
 </svg>
 `;

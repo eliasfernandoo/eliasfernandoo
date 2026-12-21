@@ -99,8 +99,8 @@ writeFileSync(join(root, 'data', 'stats.json'), JSON.stringify(stats, null, 1));
 
 // ---------- render ----------
 const THEMES = {
-  dark: { bg: '#0a0a0b', ghost: '#1a0d0f', text: '#e8e8ea', muted: '#7d7d85', reds: ['#4a0b10', '#7d0f17', '#b3121d', '#e11520', '#ff2d3a'], other: ['#9a9aa2', '#d9d9de'] },
-  light: { bg: '#fafafa', ghost: '#f0dcdd', text: '#16161a', muted: '#6a6a72', reds: ['#f2b4b8', '#e2757c', '#cc3b45', '#b00f1c', '#8a0a14'], other: ['#8a8a92', '#3a3a42'] },
+  dark: { bg: '#0a0a0b', ghost: '#18181b', text: '#e8e8ea', muted: '#7d7d85', reds: ['#4a0b10', '#7d0f17', '#b3121d', '#e11520', '#ff2d3a'], other: ['#9a9aa2', '#d9d9de'] },
+  light: { bg: '#fafafa', ghost: '#ebebee', invert: true, text: '#16161a', muted: '#6a6a72', reds: ['#f2b4b8', '#e2757c', '#cc3b45', '#b00f1c', '#8a0a14'], other: ['#8a8a92', '#3a3a42'] },
 };
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 const nf = new Intl.NumberFormat('pt-BR');
@@ -123,24 +123,24 @@ const ghost = (x, y, s, t) => `<rect x="${x}" y="${y}" width="${s}" height="${s}
 
 function renderStats(t) {
   seed = 7;
-  const W = 900, H = 300, base = 238, S = 14, P = 16, MAXH = 11;
+  const W = 900, H = 320, base = 262, S = 14, P = 16, MAXH = 11, BW = 2 * P + S;
   const bars = [['commits', commits12m], ['PRs', prs12m], ['issues', issues12m], ['repos', reposTouched], ['dias ativos', activeDays]].filter(([, v]) => v !== null);
   const maxv = Math.max(...bars.map(([, v]) => v), 1);
   const o = [head(W, H, 'Estatísticas dos últimos 12 meses',
     `Barras de quadrados com ${bars.map(([n, v]) => `${v} ${n}`).join(', ')} e distribuição de linguagens por arquivos.`, t)];
   o.push(`<text class="m" x="48" y="34" fill="${t.muted}">últimos 12 meses · inclui repositórios privados</text>`);
-  o.push(`<text class="m" x="540" y="34" text-anchor="end" fill="${t.text}">${reposTouched} repositórios · ${reposPrivate} privados</text>`);
+  o.push(`<text class="m" x="48" y="54" fill="${t.text}">${reposTouched} repositórios · ${reposPrivate} privados</text>`);
   bars.forEach(([label, v], i) => {
-    const bx = 56 + i * 96;
+    const bx = 48 + i * 104;
     const h = v > 0 ? Math.max(1, Math.round(MAXH * Math.sqrt(v / maxv))) : 0;
     for (let k = 0; k < h; k++) {
       const lvl = 1 + Math.round((k / Math.max(1, h - 1)) * 3.4);
-      o.push(cell(bx, base - (k + 1) * P, S, t.reds[Math.min(4, h === 1 ? 4 : lvl)], 0.2 + i * 0.12 + k * 0.05 + rnd() * 0.05));
+      for (let col = 0; col < 3; col++) o.push(cell(bx + col * P, base - (k + 1) * P, S, t.reds[Math.min(4, h === 1 ? 4 : lvl)], 0.2 + i * 0.12 + k * 0.05 + rnd() * 0.05));
     }
-    if (h === 0) o.push(ghost(bx, base - P, S, t));
+    if (h === 0) for (let col = 0; col < 3; col++) o.push(ghost(bx + col * P, base - P, S, t));
     const top = base - Math.max(h, 1) * P;
-    o.push(`<text class="m" x="${bx + S / 2}" y="${top - 8}" text-anchor="middle" fill="${t.text}" font-weight="700">${nf.format(v)}</text>`);
-    o.push(`<text class="m" x="${bx + S / 2}" y="${base + 22}" text-anchor="middle" fill="${t.muted}" style="font-size:10px">${label}</text>`);
+    o.push(`<text class="m" x="${bx + BW / 2}" y="${top - 8}" text-anchor="middle" fill="${t.text}" font-weight="700">${nf.format(v)}</text>`);
+    o.push(`<text class="m" x="${bx + BW / 2}" y="${base + 22}" text-anchor="middle" fill="${t.muted}" style="font-size:11px">${label}</text>`);
   });
   // waffle de linguagens (arquivos versionados)
   const top = langs.slice(0, 5), rest = langs.slice(5).reduce((a, l) => a + l.pct, 0);
@@ -149,7 +149,7 @@ function renderStats(t) {
   const counts = legend.map((l) => Math.max(1, Math.round(l.pct)));
   while (counts.reduce((a, b) => a + b, 0) > 100) counts[counts.indexOf(Math.max(...counts))]--;
   while (counts.reduce((a, b) => a + b, 0) < 100) counts[0]++;
-  const wx = 590, wy = 62, wP = 15, wS = 12;
+  const wx = 580, wy = 74, wP = 15, wS = 12;
   o.push(`<text class="m" x="${wx}" y="34" fill="${t.muted}">linguagens · % dos arquivos</text>`);
   let idx = 0;
   counts.forEach((n, li) => { for (let k = 0; k < n; k++, idx++) {
@@ -157,10 +157,10 @@ function renderStats(t) {
     o.push(cell(wx + c * wP, wy + r * wP, wS, colors[li], 0.3 + r * 0.07 + rnd() * 0.1));
   } });
   legend.forEach((l, i) => {
-    const ly = wy + 8 + i * 26;
+    const ly = wy + 10 + i * 24;
     o.push(`<rect x="${wx + 170}" y="${ly - 10}" width="10" height="10" rx="1" fill="${colors[i]}"/>`);
     o.push(`<text class="m" x="${wx + 188}" y="${ly}" fill="${t.text}">${l.name}</text>`);
-    o.push(`<text class="m" x="${wx + 188}" y="${ly + 13}" fill="${t.muted}" style="font-size:10px">${l.pct.toFixed(1).replace('.', ',')}%</text>`);
+    o.push(`<text class="m" x="${W - 28}" y="${ly}" text-anchor="end" fill="${t.muted}">${l.pct.toFixed(1).replace('.', ',')}%</text>`);
   });
   return o.join('\n') + '\n</svg>\n';
 }
@@ -173,12 +173,12 @@ function renderStreak(t) {
   const q = (p) => nz[Math.min(nz.length - 1, Math.floor(nz.length * p))] || 1;
   const cut = [q(0.25), q(0.5), q(0.75)];
   const level = (n) => (n === 0 ? 0 : n <= cut[0] ? 1 : n <= cut[1] ? 2 : n <= cut[2] ? 3 : 4);
-  let prevMonth = -1;
+  let prevMonth = -1, lastLabel = -9;
   for (let w = 0; w < 53; w++) {
     const colStart = new Date(start); colStart.setDate(colStart.getDate() + w * 7);
-    if (colStart.getMonth() !== prevMonth && w < 51) {
-      o.push(`<text class="m" x="${x0 + w * P}" y="${y0 - 10}" fill="${t.muted}" style="font-size:10px">${MONTHS[colStart.getMonth()]}</text>`);
-      prevMonth = colStart.getMonth();
+    if (colStart.getMonth() !== prevMonth && w < 51 && w - lastLabel >= 3) {
+      o.push(`<text class="m" x="${x0 + w * P}" y="${y0 - 10}" fill="${t.muted}" style="font-size:11px">${MONTHS[colStart.getMonth()]}</text>`);
+      prevMonth = colStart.getMonth(); lastLabel = w;
     }
     for (let r = 0; r < 7; r++) {
       const d = new Date(colStart); d.setDate(d.getDate() + r);
@@ -187,16 +187,16 @@ function renderStreak(t) {
       o.push(lv === 0 ? ghost(x, y, S, t) : cell(x, y, S, t.reds[lv], w * 0.03 + rnd() * 0.15));
     }
   }
-  [['seg', 1], ['qua', 3], ['sex', 5]].forEach(([l, r]) => o.push(`<text class="m" x="${x0 - 8}" y="${y0 + r * P + 9}" text-anchor="end" fill="${t.muted}" style="font-size:10px">${l}</text>`));
+  [['seg', 1], ['qua', 3], ['sex', 5]].forEach(([l, r]) => o.push(`<text class="m" x="${x0 - 8}" y="${y0 + r * P + 9}" text-anchor="end" fill="${t.muted}" style="font-size:11px">${l}</text>`));
   const mx = 730;
   [[nf.format(commits12m), 'commits em 12 meses'], [`${current}`, 'dias · sequência atual'], [`${longest}`, 'dias · maior sequência']].forEach(([v, l], i) => {
     const my = 78 + i * 56;
     o.push(`<text class="big" x="${mx}" y="${my}" fill="${t.reds[4]}">${v}</text>`);
     o.push(`<text class="m" x="${mx}" y="${my + 18}" fill="${t.muted}" style="font-size:11px">${l}</text>`);
   });
-  o.push(`<text class="m" x="${x0}" y="${y0 + 7 * P + 28}" fill="${t.muted}" style="font-size:10px">menos</text>`);
+  o.push(`<text class="m" x="${x0}" y="${y0 + 7 * P + 28}" fill="${t.muted}" style="font-size:11px">menos</text>`);
   [0, 1, 2, 3, 4].forEach((lv, i) => o.push(lv === 0 ? ghost(x0 + 40 + i * P, y0 + 7 * P + 19, S, t) : `<rect x="${x0 + 40 + i * P}" y="${y0 + 7 * P + 19}" width="${S}" height="${S}" rx="1" fill="${t.reds[lv]}"/>`));
-  o.push(`<text class="m" x="${x0 + 40 + 5 * P + 6}" y="${y0 + 7 * P + 28}" fill="${t.muted}" style="font-size:10px">mais</text>`);
+  o.push(`<text class="m" x="${x0 + 40 + 5 * P + 6}" y="${y0 + 7 * P + 28}" fill="${t.muted}" style="font-size:11px">mais</text>`);
   return o.join('\n') + '\n</svg>\n';
 }
 
