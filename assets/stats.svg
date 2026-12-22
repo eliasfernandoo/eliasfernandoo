@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
 <title id="t">Estatísticas dos últimos 12 meses</title>
-<desc id="d">Barras de quadrados com 4430 contribuições, 140 dias ativos, 34 semanas ativas, 12 maior sequência e distribuição de linguagens por arquivos.</desc>
+<desc id="d">Barras de quadrados com 4438 contribuições, 140 dias ativos, 34 semanas ativas, 12 maior sequência e distribuição de linguagens por arquivos.</desc>
 <style>
 .m{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .big{font:700 26px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -45,7 +45,7 @@
 <rect class="c" x="48" y="86" width="14" height="14" rx="1" fill="#ff2d3a" style="animation-delay:0.72s"/>
 <rect class="c" x="64" y="86" width="14" height="14" rx="1" fill="#ff2d3a" style="animation-delay:0.71s"/>
 <rect class="c" x="80" y="86" width="14" height="14" rx="1" fill="#ff2d3a" style="animation-delay:0.71s"/>
-<text class="m" x="71" y="78" text-anchor="middle" fill="#e8e8ea" font-weight="700">4.430</text>
+<text class="m" x="71" y="78" text-anchor="middle" fill="#e8e8ea" font-weight="700">4.438</text>
 <text class="m" x="71" y="284" text-anchor="middle" fill="#7d7d85" style="font-size:11px">contribuições</text>
 <rect class="c" x="176" y="246" width="14" height="14" rx="1" fill="#7d0f17" style="animation-delay:0.35s"/>
 <rect class="c" x="192" y="246" width="14" height="14" rx="1" fill="#7d0f17" style="animation-delay:0.36s"/>

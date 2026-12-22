@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="232" viewBox="0 0 900 232" role="img" aria-labelledby="t d">
 <title id="t">Contribuições e sequência</title>
-<desc id="d">Calendário de 4.430 contribuições nos últimos 12 meses, 140 dias ativos e maior sequência de 12 dias.</desc>
+<desc id="d">Calendário de 4.438 contribuições nos últimos 12 meses, 140 dias ativos e maior sequência de 12 dias.</desc>
 <style>
 .m{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .big{font:700 26px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -397,7 +397,7 @@
 <text class="m" x="730" y="96" fill="#7d7d85" style="font-size:11px">dias ativos em 12 meses</text>
 <text class="big" x="730" y="134" fill="#ff2d3a">12</text>
 <text class="m" x="730" y="152" fill="#7d7d85" style="font-size:11px">dias · maior sequência</text>
-<text class="big" x="730" y="190" fill="#ff2d3a">4.430</text>
+<text class="big" x="730" y="190" fill="#ff2d3a">4.438</text>
 <text class="m" x="730" y="208" fill="#7d7d85" style="font-size:11px">contribuições em 12 meses</text>
 <text class="m" x="64" y="176" fill="#7d7d85" style="font-size:11px">menos</text>
 <rect x="104" y="167" width="10" height="10" rx="1" fill="#18181b"/>
