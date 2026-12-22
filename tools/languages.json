@@ -1,0 +1,13 @@
+{
+ "updatedAt": "2026-12-22",
+ "note": "Gerado por tools/build-languages.mjs a partir dos repositórios locais. Só nomes de linguagem e porcentagens.",
+ "languages": [
+  { "name": "TypeScript", "pct": 87 },
+  { "name": "SQL", "pct": 5.3 },
+  { "name": "JavaScript", "pct": 4.2 },
+  { "name": "Java", "pct": 1.2 },
+  { "name": "Prisma", "pct": 1 },
+  { "name": "Python", "pct": 0.8 },
+  { "name": "CSS", "pct": 0.4 }
+ ]
+}

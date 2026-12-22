@@ -49,13 +49,13 @@ Contact: [eliasfernando.2007@gmail.com](mailto:eliasfernando.2007@gmail.com)
 ### ▪ stats &nbsp;`git shortlog -sn --since="1 year ago"`
 
 <p align="center">
-  <img src="assets/stats.svg" alt="Estatísticas dos últimos 12 meses: commits, pull requests, issues, repositórios, dias ativos e linguagens" width="900">
+  <img src="assets/stats.svg" alt="Estatísticas dos últimos 12 meses, atualizadas todo dia: contribuições, dias ativos, semanas ativas, maior sequência e linguagens" width="900">
 </p>
 
 ### ▪ streak &nbsp;`git log --since="1 year ago" --format=%ad | uniq -c`
 
 <p align="center">
-  <img src="assets/streak.svg" alt="Calendário de contribuições dos últimos 12 meses, com dias ativos, maior sequência e total de commits" width="900">
+  <img src="assets/streak.svg" alt="Calendário de contribuições dos últimos 12 meses, com dias ativos, maior sequência e total de contribuições" width="900">
 </p>
 
 ### ▪ projects &nbsp;`gh repo list --pinned`
