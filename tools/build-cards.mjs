@@ -9,6 +9,9 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const T = { bg: '#0a0a0b', ghost: '#18181b', text: '#e8e8ea', muted: '#7d7d85', red: '#ff2d3a', red2: '#b3121d' };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// genérico de propósito: os projetos da empresa são privados
+const NOW = 'em andamento: sistemas internos, web e mobile';
+
 const LOG = [
   ['4f2a9c1', true, 'analista de TI na N-MultiFibra, com foco em desenvolvimento full stack'],
   ['8b7d3e0', false, 'APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL'],
@@ -30,8 +33,10 @@ const head = (W, H, title, desc) => `<svg xmlns="http://www.w3.org/2000/svg" wid
 `;
 
 function about() {
-  const W = 900, row = 34, y0 = 44, H = y0 + LOG.length * row - 6;
-  const o = [head(W, H, 'about: git log --graph', LOG.map(([, , m]) => m).join('. '))];
+  const W = 900, row = 34, y0 = 92, H = y0 + LOG.length * row - 6;
+  const o = [head(W, H, 'about: git log --graph', [NOW, ...LOG.map(([, , m]) => m)].join('. '))];
+  o.push(`<text class="m" x="40" y="38"><tspan fill="${T.red}">$</tspan><tspan fill="${T.text}"> git status</tspan></text>`);
+  o.push(`<text class="m c" x="40" y="62" style="animation-delay:.05s"><tspan fill="${T.muted}">On branch main ·</tspan> <tspan fill="${T.text}">${esc(NOW)}</tspan></text>`);
   o.push(`<line class="c" x1="52" y1="${y0 - 5}" x2="52" y2="${y0 + (LOG.length - 1) * row - 5}" stroke="${T.red2}" stroke-width="2" style="animation-delay:.1s"/>`);
   LOG.forEach(([hash, headRef, msg], i) => {
     const y = y0 + i * row, d = (0.2 + i * 0.18).toFixed(2);

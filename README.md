@@ -4,10 +4,27 @@
 
 Construindo APIs, painéis web e apps mobile de ponta a ponta, do banco de dados à interface.
 
+<details>
+<summary><b>English version</b></summary>
+<br>
+
+IT Analyst at N-MultiFibra, focused on full stack development. I build APIs, web dashboards and mobile apps end to end, from the database to the interface.
+
+- **Back end:** APIs in Node.js and TypeScript with Express, Prisma, MySQL, PostgreSQL and Redis
+- **Web:** dashboards in Next.js and React with Tailwind CSS
+- **Mobile:** apps in React Native with Expo
+- **Currently:** internal systems, web and mobile
+
+All my projects are private for now, so the stats below come from my private work: totals and languages only.
+
+Contact: [eliasfernando.2007@gmail.com](mailto:eliasfernando.2007@gmail.com)
+
+</details>
+
 ### ▪ about &nbsp;`git log --graph`
 
 <p align="center">
-  <img src="assets/about.svg" alt="Analista de TI na N-MultiFibra, com foco em desenvolvimento full stack. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. Painéis web em Next.js e React. App mobile em React Native com Expo." width="900">
+  <img src="assets/about.svg" alt="Em andamento: sistemas internos, web e mobile. Analista de TI na N-MultiFibra, com foco em desenvolvimento full stack. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. Painéis web em Next.js e React. App mobile em React Native com Expo." width="900">
 </p>
 
 ### ▪ stack &nbsp;`ls ~/stack | wc -l`
@@ -38,7 +55,7 @@ Construindo APIs, painéis web e apps mobile de ponta a ponta, do banco de dados
 ### ▪ streak &nbsp;`git log --since="1 year ago" --format=%ad | uniq -c`
 
 <p align="center">
-  <img src="assets/streak.svg" alt="Calendário de contribuições dos últimos 12 meses, com sequência atual e maior sequência" width="900">
+  <img src="assets/streak.svg" alt="Calendário de contribuições dos últimos 12 meses, com dias ativos, maior sequência e total de commits" width="900">
 </p>
 
 ### ▪ projects &nbsp;`gh repo list --pinned`

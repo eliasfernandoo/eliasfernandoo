@@ -168,7 +168,7 @@ function renderStats(t) {
 function renderStreak(t) {
   seed = 11;
   const W = 900, H = 232, x0 = 64, y0 = 64, P = 12, S = 10;
-  const o = [head(W, H, 'Contribuições e sequência', `Calendário de ${nf.format(commits12m)} commits nos últimos 12 meses, com sequência atual de ${current} dias e maior sequência de ${longest} dias.`, t)];
+  const o = [head(W, H, 'Contribuições e sequência', `Calendário de ${nf.format(commits12m)} commits nos últimos 12 meses, ${activeDays} dias ativos e maior sequência de ${longest} dias.`, t)];
   const nz = Object.values(days).filter((n) => n > 0).sort((a, b) => a - b);
   const q = (p) => nz[Math.min(nz.length - 1, Math.floor(nz.length * p))] || 1;
   const cut = [q(0.25), q(0.5), q(0.75)];
@@ -189,7 +189,7 @@ function renderStreak(t) {
   }
   [['seg', 1], ['qua', 3], ['sex', 5]].forEach(([l, r]) => o.push(`<text class="m" x="${x0 - 8}" y="${y0 + r * P + 9}" text-anchor="end" fill="${t.muted}" style="font-size:11px">${l}</text>`));
   const mx = 730;
-  [[nf.format(commits12m), 'commits em 12 meses'], [`${current}`, 'dias · sequência atual'], [`${longest}`, 'dias · maior sequência']].forEach(([v, l], i) => {
+  [[`${activeDays}`, 'dias ativos em 12 meses'], [`${longest}`, 'dias · maior sequência'], [nf.format(commits12m), 'commits em 12 meses']].forEach(([v, l], i) => {
     const my = 78 + i * 56;
     o.push(`<text class="big" x="${mx}" y="${my}" fill="${t.reds[4]}">${v}</text>`);
     o.push(`<text class="m" x="${mx}" y="${my + 18}" fill="${t.muted}" style="font-size:11px">${l}</text>`);
