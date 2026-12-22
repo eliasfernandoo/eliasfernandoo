@@ -1,0 +1,12 @@
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{user(login:"eliasfernandoo"){contributionsCollection{totalCommitContributions totalPullRequestContributions totalIssueContributions restrictedContributionsCount totalRepositoriesWithContributedCommits contributionCalendar{totalContributions}}}}' --jq .data.user.contributionsCollection
