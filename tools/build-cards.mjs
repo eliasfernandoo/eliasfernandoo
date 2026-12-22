@@ -13,7 +13,8 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, 
 const NOW = 'em andamento: sistemas internos, web e mobile';
 
 const LOG = [
-  ['4f2a9c1', true, 'analista de TI na N-MultiFibra, com foco em desenvolvimento full stack'],
+  ['4f2a9c1', true, 'analista de TI na N-MultiFibra · arquitetura de software e full stack'],
+  ['e7b0d19', false, 'arquitetura: banco, segurança, APIs, falhas e organização antes do código'],
   ['8b7d3e0', false, 'APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL'],
   ['c91e5a7', false, 'painéis web em Next.js e React'],
   ['a5d2f48', false, 'app mobile em React Native com Expo'],

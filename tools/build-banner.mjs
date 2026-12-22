@@ -7,7 +7,7 @@ import { dirname, join } from 'node:path';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const NAME = 'ELIAS';
 const PROMPT = ['elias', 'dev', './whoami'];
-const TAGLINE = 'Analista de TI @ N-MultiFibra · Desenvolvimento Full Stack';
+const TAGLINE = 'Analista de TI · Arquitetura de Software · Full Stack';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const photoPath = process.argv[2];
 const photo = photoPath && existsSync(photoPath) ? readFileSync(photoPath) : null;

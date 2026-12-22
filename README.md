@@ -1,15 +1,16 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Elias Fernando — Analista de TI na N-MultiFibra, Desenvolvimento Full Stack" width="900">
+  <img src="assets/banner.svg" alt="Elias Fernando — Analista de TI, Arquitetura de Software, Full Stack" width="900">
 </p>
 
-Construindo APIs, painéis web e apps mobile de ponta a ponta, do banco de dados à interface.
+Arquitetura de software e desenvolvimento full stack: APIs, painéis web e apps mobile pensados de ponta a ponta, do banco de dados à segurança e à interface.
 
 <details>
 <summary><b>English version</b></summary>
 <br>
 
-IT Analyst at N-MultiFibra, focused on full stack development. I build APIs, web dashboards and mobile apps end to end, from the database to the interface.
+IT Analyst at N-MultiFibra, focused on software architecture and full stack development. I build APIs, web dashboards and mobile apps end to end, from the database to the interface.
 
+- **Architecture:** data modeling, security (auth, roles, secrets), API contracts, failure handling and code organization designed before writing code
 - **Back end:** APIs in Node.js and TypeScript with Express, Prisma, MySQL, PostgreSQL and Redis
 - **Web:** dashboards in Next.js and React with Tailwind CSS
 - **Mobile:** apps in React Native with Expo
@@ -24,7 +25,7 @@ Contact: [eliasfernando.2007@gmail.com](mailto:eliasfernando.2007@gmail.com)
 ### ▪ about &nbsp;`git log --graph`
 
 <p align="center">
-  <img src="assets/about.svg" alt="Em andamento: sistemas internos, web e mobile. Analista de TI na N-MultiFibra, com foco em desenvolvimento full stack. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. Painéis web em Next.js e React. App mobile em React Native com Expo." width="900">
+  <img src="assets/about.svg" alt="Em andamento: sistemas internos, web e mobile. Analista de TI na N-MultiFibra, arquitetura de software e full stack. Arquitetura: banco, segurança, APIs, falhas e organização antes do código. APIs em Node.js e TypeScript com Prisma, MySQL e PostgreSQL. Painéis web em Next.js e React. App mobile em React Native com Expo." width="900">
 </p>
 
 ### ▪ stack &nbsp;`ls ~/stack | wc -l`

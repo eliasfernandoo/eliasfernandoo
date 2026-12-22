@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-labelledby="t d">
 <title id="t">Elias Fernando</title>
-<desc id="d">Analista de TI @ N-MultiFibra · Desenvolvimento Full Stack. Banner em quadrados vermelhos que acendem um a um, no estilo do gráfico de contribuições do GitHub.</desc>
+<desc id="d">Analista de TI · Arquitetura de Software · Full Stack. Banner em quadrados vermelhos que acendem um a um, no estilo do gráfico de contribuições do GitHub.</desc>
 <style>
 .mono{font:15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .c{opacity:0;animation:on .3s ease-out forwards}
@@ -1788,6 +1788,6 @@
 <rect class="c" x="656" y="177" width="11" height="11" rx="1" fill="#ff2d3a" style="animation-delay:1.10s"/>
 <rect class="c" x="670" y="177" width="11" height="11" rx="1" fill="#ff2d3a" style="animation-delay:1.17s"/>
 <rect x="684" y="177" width="11" height="11" rx="1" fill="#18181b"/>
-<text class="mono fade" x="292" y="225" fill="#e8e8ea" textLength="522" lengthAdjust="spacingAndGlyphs">Analista de TI @ N-MultiFibra · Desenvolvimento Full Stack</text>
-<rect class="cur" x="820" y="212" width="9" height="17" fill="#ff2d3a"/>
+<text class="mono fade" x="292" y="225" fill="#e8e8ea" textLength="477" lengthAdjust="spacingAndGlyphs">Analista de TI · Arquitetura de Software · Full Stack</text>
+<rect class="cur" x="775" y="212" width="9" height="17" fill="#ff2d3a"/>
 </svg>
